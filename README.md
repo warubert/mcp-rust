@@ -1,6 +1,7 @@
 # mcp-rust
 
 MCP básico de exemplo escrito em rust
+
 rodar docker
 docker build -t rust_mcp .
 docker run -i --rm -v ./production-crash.log:/app/production-crash.log rust_mcp

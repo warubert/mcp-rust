@@ -10,6 +10,7 @@ docker run -i --rm -v ./production-crash.log:/app/production-crash.log rust_mcp
 ```
 
 config do claude
+``` 
 "mcpServers": {
 "roma-demo": {
 "command": "docker",
@@ -23,3 +24,4 @@ config do claude
 ]
 }
 },
+``` 
